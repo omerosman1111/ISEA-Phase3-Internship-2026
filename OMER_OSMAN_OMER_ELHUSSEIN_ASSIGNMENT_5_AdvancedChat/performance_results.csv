@@ -1,0 +1,4 @@
+clients,broadcast_messages,private_messages,avg_delay_ms,throughput_msgs_per_sec
+2,80,20,3.522,12.297
+3,120,30,4.089,12.299
+4,160,40,8.432,12.344
